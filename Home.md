@@ -1,1 +1,1 @@
-Welcome to the kubia2-lore-contribution wiki!
+[Access our fandom page here!](https://kubia2.fandom.com/wiki/Kubia2_Wiki)
